@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - GrapplePoint
+  - Kunai
   layers:
   - Default
   - TransparentFX
